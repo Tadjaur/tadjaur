@@ -158,8 +158,8 @@ const experiences: Experience[] = [
 		company: "Vimex SARL",
 		companyUrl: "https://vimex-sarl.com",
 		startDate: "May 2025",
-		endDate: "January 2026",
-		duration: "8 mos",
+		endDate: "December 2026",
+		duration: "1yr, 8 mos",
 		description: [
 			"Architected and engineered a comprehensive 3-app logistics ecosystem handling real-time delivery and stock management",
 			"Developed an internal automation engine (WhatsApp Bot) in Golang using ConnectRPC to minimize payload size and enforce strictly typed contracts",

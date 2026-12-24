@@ -13,6 +13,7 @@ export interface Skill {
 		| "mobile"
 		| "devops"
 		| "database"
+		| "BaS"
 		| "tools"
 		| "other";
 	icon?: string;
@@ -91,7 +92,7 @@ const personalInfo: PersonalInfo = {
 	surname: "Tadjaur",
 	firstName: "Aurelien",
 	lastName: "Tadjening",
-	title: "Fullstack Lead Developer",
+	title: "Fullstack Developer",
 	email: "tadjaur@tas-groups.com",
 	linkedin: "https://linkedin.com/in/tadjaur",
 	github: "https://github.com/tadjaur",
@@ -99,8 +100,8 @@ const personalInfo: PersonalInfo = {
 	location: "Cameroon",
 	timezone: "4 hrs overlap (PST or EST)",
 	availability: "Ready to start immediately",
-	totalYearsExperience: 5,
-	bio: `Fullstack Lead with 5 years of experience in software development. 
+	totalYearsExperience: 6,
+	bio: `Fullstack Lead with 6 years of experience in software development. 
 Proficient in React, Node.js, TypeScript, Golang, Docker, AWS, Firebase, and Git. 
 Skilled in project management, team leadership, and problem-solving. 
 Experienced in e-learning, logistics, and restaurant industries.`,
@@ -113,14 +114,14 @@ Experienced in e-learning, logistics, and restaurant industries.`,
 // ============================================
 const skills: Skill[] = [
 	// Frontend
-	{ name: "TypeScript/JavaScript", years: 5, category: "frontend" },
-	{ name: "React", years: 5, category: "frontend" },
+	{ name: "TypeScript/JavaScript", years: 6, category: "frontend" },
+	{ name: "React", years: 6, category: "frontend" },
 	{ name: "Angular", years: 1, category: "frontend" },
 	{ name: "Next.js", years: 1, category: "frontend" },
 
 	// Backend
-	{ name: "Node.js", years: 4, category: "backend" },
-	{ name: "Express.js", years: 4, category: "backend" },
+	{ name: "Node.js", years: 5, category: "backend" },
+	{ name: "Express.js", years: 5, category: "backend" },
 	{ name: "Nest.js", years: 2, category: "backend" },
 	{ name: "Golang", years: 2, category: "backend" },
 	{ name: "REST/RESTful APIs", years: 4, category: "backend" },
@@ -128,23 +129,22 @@ const skills: Skill[] = [
 	{ name: "Flask", years: 1, category: "backend" },
 
 	// Mobile
-	{ name: "Flutter", years: 2, category: "mobile" },
-	{ name: "Dart", years: 2, category: "mobile" },
-	{ name: "React Native", years: 1, category: "mobile" },
+	{ name: "Flutter", years: 3, category: "mobile" },
+	{ name: "React Native/Expo", years: 3, category: "mobile" },
 
 	// DevOps
-	{ name: "Docker", years: 1, category: "devops" },
+	{ name: "Docker", years: 4, category: "devops" },
 	{ name: "AWS", years: 1, category: "devops" },
-	{ name: "CI/CD", years: 1, category: "devops" },
-	{ name: "Cloud", years: 1, category: "devops" },
+	{ name: "Cloud", years: 4, category: "devops" },
+	{ name: "CI/CD", years: 4, category: "devops" },
 
 	// Database
-	{ name: "Firebase", years: 3, category: "database" },
+	{ name: "Firebase", years: 4, category: "BaS" },
 	{ name: "MongoDB", years: 1, category: "database" },
 
 	// Tools
-	{ name: "Git", years: 5, category: "tools" },
-	{ name: "GitHub", years: 2, category: "tools" },
+	{ name: "Git", years: 6, category: "tools" },
+	{ name: "GitHub", years: 5, category: "tools" },
 	{ name: "Figma", years: 1, category: "tools" },
 	{ name: "Jira", years: 1, category: "tools" },
 ];

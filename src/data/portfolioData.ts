@@ -8,14 +8,14 @@ export interface Skill {
 	name: string;
 	years: number;
 	category:
-		| "frontend"
-		| "backend"
-		| "mobile"
-		| "devops"
-		| "database"
+		| "Frontend"
+		| "Backend"
+		| "Mobile"
+		| "DevOps"
+		| "Database"
 		| "BaS"
-		| "tools"
-		| "other";
+		| "Tools"
+		| "Other";
 	icon?: string;
 }
 
@@ -114,39 +114,39 @@ Experienced in e-learning, logistics, and restaurant industries.`,
 // ============================================
 const skills: Skill[] = [
 	// Frontend
-	{ name: "TypeScript/JavaScript", years: 6, category: "frontend" },
-	{ name: "React", years: 6, category: "frontend" },
-	{ name: "Angular", years: 1, category: "frontend" },
-	{ name: "Next.js", years: 1, category: "frontend" },
+	{ name: "TypeScript/JavaScript", years: 6, category: "Frontend" },
+	{ name: "React", years: 6, category: "Frontend" },
+	{ name: "Angular", years: 1, category: "Frontend" },
+	{ name: "Next.js", years: 1, category: "Frontend" },
 
 	// Backend
-	{ name: "Node.js", years: 5, category: "backend" },
-	{ name: "Express.js", years: 5, category: "backend" },
-	{ name: "Nest.js", years: 2, category: "backend" },
-	{ name: "Golang", years: 2, category: "backend" },
-	{ name: "REST/RESTful APIs", years: 4, category: "backend" },
-	{ name: "Python", years: 1, category: "backend" },
-	{ name: "Flask", years: 1, category: "backend" },
+	{ name: "Node.js", years: 5, category: "Backend" },
+	{ name: "Express.js", years: 5, category: "Backend" },
+	{ name: "Nest.js", years: 2, category: "Backend" },
+	{ name: "Golang", years: 2, category: "Backend" },
+	{ name: "REST/RESTful APIs", years: 4, category: "Backend" },
+	{ name: "Python", years: 1, category: "Backend" },
+	{ name: "Flask", years: 1, category: "Backend" },
 
 	// Mobile
-	{ name: "Flutter", years: 3, category: "mobile" },
-	{ name: "React Native/Expo", years: 3, category: "mobile" },
+	{ name: "Flutter", years: 3, category: "Mobile" },
+	{ name: "React Native/Expo", years: 3, category: "Mobile" },
 
 	// DevOps
-	{ name: "Docker", years: 4, category: "devops" },
-	{ name: "AWS", years: 1, category: "devops" },
-	{ name: "Cloud", years: 4, category: "devops" },
-	{ name: "CI/CD", years: 4, category: "devops" },
+	{ name: "Docker", years: 4, category: "DevOps" },
+	{ name: "AWS", years: 1, category: "DevOps" },
+	{ name: "Cloud", years: 4, category: "DevOps" },
+	{ name: "CI/CD", years: 4, category: "DevOps" },
 
 	// Database
 	{ name: "Firebase", years: 4, category: "BaS" },
-	{ name: "MongoDB", years: 1, category: "database" },
+	{ name: "MongoDB", years: 1, category: "Database" },
 
 	// Tools
-	{ name: "Git", years: 6, category: "tools" },
-	{ name: "GitHub", years: 5, category: "tools" },
-	{ name: "Figma", years: 1, category: "tools" },
-	{ name: "Jira", years: 1, category: "tools" },
+	{ name: "Git", years: 6, category: "Tools" },
+	{ name: "GitHub", years: 5, category: "Tools" },
+	{ name: "Figma", years: 1, category: "Tools" },
+	{ name: "Jira", years: 1, category: "Tools" },
 ];
 
 // ============================================
@@ -705,13 +705,14 @@ export const getExperiencesWithProjectCount = () => {
  */
 export const getSkillCategories = () => {
 	const categories: { [key in Skill["category"]]: Skill[] } = {
-		frontend: [],
-		backend: [],
-		mobile: [],
-		devops: [],
-		database: [],
-		tools: [],
-		other: [],
+		Frontend: [],
+		Backend: [],
+		Mobile: [],
+		DevOps: [],
+		Database: [],
+		BaS: [],
+		Tools: [],
+		Other: [],
 	};
 
 	skills.forEach((skill) => {

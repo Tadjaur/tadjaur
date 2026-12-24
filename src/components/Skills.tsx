@@ -14,25 +14,30 @@ const categoryLabels: Record<
 	string,
 	{ name: string; icon: string; color: string }
 > = {
-	frontend: {
+	Frontend: {
 		name: "Frontend",
 		icon: "🎨",
 		color: "from-blue-500 to-cyan-500",
 	},
-	backend: {
+	Backend: {
 		name: "Backend",
 		icon: "⚙️",
 		color: "from-green-500 to-emerald-500",
 	},
-	mobile: { name: "Mobile", icon: "📱", color: "from-purple-500 to-pink-500" },
-	devops: { name: "DevOps", icon: "🚀", color: "from-orange-500 to-red-500" },
-	database: {
+	Mobile: { name: "Mobile", icon: "📱", color: "from-purple-500 to-pink-500" },
+	DevOps: { name: "DevOps", icon: "🚀", color: "from-orange-500 to-red-500" },
+	BaS: {
+		name: "BaS",
+		icon: "🗄️",
+		color: "from-yellow-500 to-amber-500",
+	},
+	Database: {
 		name: "Database",
 		icon: "🗄️",
 		color: "from-yellow-500 to-amber-500",
 	},
-	tools: { name: "Tools", icon: "🛠️", color: "from-indigo-500 to-violet-500" },
-	other: { name: "Other", icon: "📦", color: "from-gray-500 to-slate-500" },
+	Tools: { name: "Tools", icon: "🛠️", color: "from-indigo-500 to-violet-500" },
+	Other: { name: "Other", icon: "📦", color: "from-gray-500 to-slate-500" },
 };
 
 export default function Skills() {
